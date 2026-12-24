@@ -84,6 +84,19 @@ section { padding: 80px 0; }
 .icon:hover { background: var(--deep); color: #fff; border-color: var(--deep); }
 
 .foot { padding: 28px 0; font-size: 14px; color: var(--muted); }
+.foot-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.foot a { color: var(--muted); }
+.small { margin-top: 14px; font-size: 14px; }
+.small a { color: var(--muted); }
+
+/* Privacy page */
+.legal { padding: 64px 0 80px; }
+.legal h1 { font-size: clamp(30px, 5vw, 42px); margin-bottom: 8px; }
+.legal h2 { font-size: 22px; margin: 36px 0 12px; }
+.legal p, .legal li { color: var(--ink); }
+.legal ul { padding-left: 20px; margin: 0 0 14px; }
+.legal li { margin-bottom: 6px; }
+.legal .updated { color: var(--muted); font-size: 15px; }
 
 /* Mobile */
 @media (max-width: 760px) {

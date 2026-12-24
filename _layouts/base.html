@@ -1,0 +1,45 @@
+{%- assign d = site.data.content -%}
+{%- assign c = d[page.lang] -%}
+{%- if page.lang == 'en' -%}{%- assign home = '/en/' | relative_url -%}{%- else -%}{%- assign home = '/' | relative_url -%}{%- endif -%}
+{%- if page.is_home -%}{%- assign anchor = '' -%}{%- else -%}{%- assign anchor = home -%}{%- endif -%}
+{%- assign url_nl = page.url_nl | default: '/' | relative_url -%}
+{%- assign url_en = page.url_en | default: '/en/' | relative_url -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shabakon | {% if page.title %}{{ page.title }}{% else %}{{ c.hero.title }}{% endif %}</title>
+  <meta name="description" content="{{ c.meta_description }}">
+  <link rel="alternate" hreflang="nl" href="{{ site.url }}{{ url_nl }}">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ url_en }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f3d3e'/><text x='16' y='22' font-size='17' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23f4efe6'>S</text></svg>">
+  <style>
+{% include style.css %}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="logo" href="{{ home }}">Shabakon</a>
+      <nav>
+        <a href="{{ anchor }}#how">{{ c.nav.how }}</a>
+        <a href="{{ anchor }}#about">{{ c.nav.about }}</a>
+        <a href="{{ anchor }}#contact">{{ c.nav.contact }}</a>
+        <span class="langs">
+          <a class="lang{% if page.lang == 'nl' %} active{% endif %}" href="{{ url_nl }}" hreflang="nl" aria-label="Nederlands">
+            <svg class="flag" viewBox="0 0 9 6" aria-hidden="true"><rect width="9" height="6" fill="#21468B"/><rect width="9" height="4" fill="#fff"/><rect width="9" height="2" fill="#AE1C28"/></svg>NL</a>
+          <a class="lang{% if page.lang == 'en' %} active{% endif %}" href="{{ url_en }}" hreflang="en" aria-label="English">
+            <svg class="flag" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="uk-{{ page.lang }}"><rect width="60" height="30"/></clipPath><g clip-path="url(#uk-{{ page.lang }})"><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="2"/><path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/></g></svg>EN</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+{{ content }}
+
+  <footer class="foot">
+    <div class="wrap foot-inner"><span>© {{ site.time | date: '%Y' }} Shabakon</span><a href="{{ c.privacy_url | relative_url }}">{{ c.privacy_label }}</a></div>
+  </footer>
+</body>
+</html>

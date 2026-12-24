@@ -6,6 +6,9 @@ email: hans@shabakon.com
 linkedin: https://www.linkedin.com/in/hkatib
 
 nl:
+  privacy_url: /privacy/
+  privacy_label: Privacyverklaring
+  privacy_note: Zo gaan we om met je gegevens
   meta_description: Shabakon brengt je Salesforce op orde, met één vast aanspreekpunt in Nederland.
   nav:
     how: Hoe we werken
@@ -60,6 +63,9 @@ nl:
     linkedin_label: LinkedIn
 
 en:
+  privacy_url: /en/privacy/
+  privacy_label: Privacy statement
+  privacy_note: How we handle your data
   meta_description: Shabakon gets your Salesforce back on track, with one point of contact in the Netherlands.
   nav:
     how: How we work

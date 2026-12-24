@@ -1,37 +1,8 @@
+---
+layout: base
+---
 {%- assign d = site.data.content -%}
 {%- assign c = d[page.lang] -%}
-<!DOCTYPE html>
-<html lang="{{ page.lang }}">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shabakon | {{ c.hero.title }}</title>
-  <meta name="description" content="{{ c.meta_description }}">
-  <link rel="alternate" hreflang="nl" href="{{ site.url }}/">
-  <link rel="alternate" hreflang="en" href="{{ site.url }}/en/">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f3d3e'/><text x='16' y='22' font-size='17' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23f4efe6'>S</text></svg>">
-  <style>
-{% include style.css %}
-  </style>
-</head>
-<body>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="logo" href="{% if page.lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">Shabakon</a>
-      <nav>
-        <a href="#how">{{ c.nav.how }}</a>
-        <a href="#about">{{ c.nav.about }}</a>
-        <a href="#contact">{{ c.nav.contact }}</a>
-        <span class="langs">
-          <a class="lang{% if page.lang == 'nl' %} active{% endif %}" href="{{ '/' | relative_url }}" hreflang="nl" aria-label="Nederlands">
-            <svg class="flag" viewBox="0 0 9 6" aria-hidden="true"><rect width="9" height="6" fill="#21468B"/><rect width="9" height="4" fill="#fff"/><rect width="9" height="2" fill="#AE1C28"/></svg>NL</a>
-          <a class="lang{% if page.lang == 'en' %} active{% endif %}" href="{{ '/en/' | relative_url }}" hreflang="en" aria-label="English">
-            <svg class="flag" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="uk-{{ page.lang }}"><rect width="60" height="30"/></clipPath><g clip-path="url(#uk-{{ page.lang }})"><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="2"/><path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/></g></svg>EN</a>
-        </span>
-      </nav>
-    </div>
-  </header>
-
   <main>
     <section class="hero">
       <div class="wrap">
@@ -93,6 +64,7 @@
       <div class="wrap narrow">
         <h2>{{ c.contact.title }}</h2>
         <a class="btn btn-light" href="{{ d.booking_url }}" target="_blank" rel="noopener">{{ c.contact.button }}</a>
+        <p class="small"><a href="{{ c.privacy_url | relative_url }}">{{ c.privacy_note }}</a></p>
         <div class="icons">
           <a class="icon" href="mailto:{{ d.email }}" aria-label="{{ c.contact.email_label }}" title="{{ c.contact.email_label }}">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
@@ -104,9 +76,3 @@
       </div>
     </section>
   </main>
-
-  <footer class="foot">
-    <div class="wrap">© {{ site.time | date: '%Y' }} Shabakon</div>
-  </footer>
-</body>
-</html>
