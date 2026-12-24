@@ -1,0 +1,102 @@
+{%- assign d = site.data.content -%}
+{%- assign c = d[page.lang] -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shabakon | {{ c.hero.title }}</title>
+  <meta name="description" content="{{ c.meta_description }}">
+  <link rel="alternate" hreflang="nl" href="{{ site.url }}/">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}/en/">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f3d3e'/><text x='16' y='22' font-size='17' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23f4efe6'>S</text></svg>">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="logo" href="{% if page.lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">Shabakon</a>
+      <nav>
+        <a href="#how">{{ c.nav.how }}</a>
+        <a href="#about">{{ c.nav.about }}</a>
+        <a href="#contact">{{ c.nav.contact }}</a>
+        <a class="lang" href="{{ c.switch_url | relative_url }}">{{ c.switch_label }}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>{{ c.hero.title }}</h1>
+        <p class="lead">{{ c.hero.text }}</p>
+        <a class="btn" href="{{ d.booking_url }}" target="_blank" rel="noopener">{{ c.hero.button }}</a>
+      </div>
+    </section>
+
+    <section class="problems">
+      <div class="wrap">
+        <h2>{{ c.problems.title }}</h2>
+        <ul class="checks">
+          {%- for item in c.problems.items %}
+          <li>{{ item }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section id="how" class="steps">
+      <div class="wrap">
+        <h2>{{ c.steps.title }}</h2>
+        <ol class="step-list">
+          {%- for s in c.steps.items %}
+          <li>
+            <span class="num">{{ forloop.index }}</span>
+            <h3>{{ s.title }}</h3>
+            <p class="tag">{{ s.tag }}</p>
+            <p>{{ s.text }}</p>
+          </li>
+          {%- endfor %}
+        </ol>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="wrap">
+        <h2>{{ c.why.title }}</h2>
+        <div class="why-grid">
+          {%- for w in c.why.items %}
+          <div>
+            <h3>{{ w.title }}</h3>
+            <p>{{ w.text }}</p>
+          </div>
+          {%- endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="wrap narrow">
+        <h2>{{ c.about.title }}</h2>
+        <p>{{ c.about.text }}</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap narrow">
+        <h2>{{ c.contact.title }}</h2>
+        <p class="lead">{{ c.contact.text }}</p>
+        <a class="btn btn-light" href="{{ d.booking_url }}" target="_blank" rel="noopener">{{ c.contact.button }}</a>
+        <p class="links">
+          {{ c.contact.email_label }}: <a href="mailto:{{ d.email }}">{{ d.email }}</a><br>
+          {{ c.contact.linkedin_label }}: <a href="{{ d.linkedin }}" target="_blank" rel="noopener">linkedin.com/in/hkatib</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">© {{ site.time | date: '%Y' }} Shabakon</div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,120 @@
+# All website copy lives here. Edit the text, commit, and the site rebuilds.
+# nl = Dutch (shabakon.com), en = English (shabakon.com/en/)
+
+booking_url: https://hans-shabakon.zohobookings.com/5017663000000041009
+email: hans@shabakon.com
+linkedin: https://www.linkedin.com/in/hkatib
+
+nl:
+  meta_description: Shabakon brengt je Salesforce op orde, met één vast aanspreekpunt in Nederland.
+  switch_label: English
+  switch_url: /en/
+  nav:
+    how: Hoe we werken
+    about: Over
+    contact: Contact
+
+  hero:
+    title: Haal meer uit je Salesforce.
+    text: Veel bedrijven betalen elk jaar voor Salesforce, maar halen er weinig uit. Shabakon brengt je inrichting op orde, met één vast aanspreekpunt in Nederland.
+    button: Plan een gratis kennismaking
+
+  problems:
+    title: Herken je dit?
+    items:
+      - Niemand weet nog precies wat er in je Salesforce is gebouwd.
+      - Medewerkers werken eromheen, of weer in Excel.
+      - Rapportages kloppen niet, dus niemand vertrouwt ze.
+      - Je oude partner is weg en er is geen beheerder.
+      - Je wilt AI of Agentforce inzetten, maar je data is er nog niet klaar voor.
+
+  steps:
+    title: Hoe we werken
+    items:
+      - title: Health Check
+        tag: 2 weken, vaste prijs
+        text: We praten met je gebruikers, bekijken je omgeving en leveren een helder rapport met de 10 belangrijkste verbeterpunten.
+      - title: Verbeteren
+        tag: Planning en prijs vooraf
+        text: We pakken de punten aan die het meest opleveren, met een duidelijke planning en prijs vooraf.
+      - title: Ondersteuning
+        tag: Vaste uren per maand
+        text: Een vast aantal uren per maand voor beheer, kleine aanpassingen en nieuwe wensen.
+
+  why:
+    title: Waarom Shabakon
+    items:
+      - title: Eén aanspreekpunt in Nederland
+        text: Je eisen worden vastgelegd in gewone taal, en al het werk wordt gecontroleerd voordat het live gaat.
+      - title: Een vast ontwikkelteam
+        text: Gecertificeerde Salesforce-specialisten, tegen een eerlijke prijs.
+      - title: Vaste prijzen waar het kan
+        text: Geen verrassingen achteraf.
+
+  about:
+    title: Over Shabakon
+    text: Shabakon is opgericht door Hans, Salesforce-consultant uit Den Haag. De naam komt van het Arabische <em>shabaka</em>, netwerk. Dat is precies wat we doen, de juiste mensen verbinden met jouw project.
+
+  contact:
+    title: Zin in een kennismaking?
+    text: Plan een gratis gesprek van 30 minuten.
+    button: Plan een gesprek
+    email_label: E-mail
+    linkedin_label: LinkedIn
+
+en:
+  meta_description: Shabakon gets your Salesforce back on track, with one point of contact in the Netherlands.
+  switch_label: Nederlands
+  switch_url: /
+  nav:
+    how: How we work
+    about: About
+    contact: Contact
+
+  hero:
+    title: Get more out of your Salesforce.
+    text: Many companies pay for Salesforce every year but get little out of it. Shabakon gets your setup back on track, with one point of contact in the Netherlands.
+    button: Book a free intro call
+
+  problems:
+    title: Sound familiar?
+    items:
+      - Nobody quite knows what's been built in your Salesforce.
+      - People work around it, or have gone back to Excel.
+      - Reports don't add up, so nobody trusts them.
+      - Your old partner is gone and there's no admin.
+      - You want to use AI or Agentforce, but your data isn't ready.
+
+  steps:
+    title: How we work
+    items:
+      - title: Health check
+        tag: 2 weeks, fixed price
+        text: We talk to your users, review your setup and deliver a clear report with the top 10 improvements.
+      - title: Improve
+        tag: Plan and price up front
+        text: We fix what matters most, with a clear plan and price up front.
+      - title: Support
+        tag: Set hours each month
+        text: A set number of hours each month for admin, small changes and new requests.
+
+  why:
+    title: Why Shabakon
+    items:
+      - title: One point of contact in the Netherlands
+        text: Your requirements captured in plain language, and every change checked before it goes live.
+      - title: A dedicated delivery team
+        text: Certified Salesforce specialists, at a fair price.
+      - title: Fixed prices where possible
+        text: No surprises afterwards.
+
+  about:
+    title: About Shabakon
+    text: Shabakon was founded by Hans, a Salesforce consultant based in The Hague. The name comes from the Arabic <em>shabaka</em>, meaning network. That's what we do, connect the right people to your project.
+
+  contact:
+    title: Want to talk?
+    text: Book a free 30-minute call.
+    button: Book a call
+    email_label: Email
+    linkedin_label: LinkedIn
