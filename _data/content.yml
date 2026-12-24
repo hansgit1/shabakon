@@ -31,7 +31,7 @@ nl:
     items:
       - title: Health Check
         tag: 2 weken, vaste prijs
-        text: We praten met je gebruikers, bekijken je omgeving en leveren een helder rapport met de 10 belangrijkste verbeterpunten.
+        text: We praten met je gebruikers, bekijken je omgeving en leveren een helder rapport met de belangrijkste verbeterpunten.
       - title: Verbeteren
         tag: Planning en prijs vooraf
         text: We pakken de punten aan die het meest opleveren, met een duidelijke planning en prijs vooraf.
@@ -86,7 +86,7 @@ en:
     items:
       - title: Health check
         tag: 2 weeks, fixed price
-        text: We talk to your users, review your setup and deliver a clear report with the top 10 improvements.
+        text: We talk to your users, review your setup and deliver a clear report with the most important improvements.
       - title: Improve
         tag: Plan and price up front
         text: We fix what matters most, with a clear plan and price up front.
