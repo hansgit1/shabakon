@@ -1,7 +1,7 @@
 title: Shabakon
 url: https://shabakon.com
-# While the site runs at hansgit1.github.io/Shabakon, baseurl must be /Shabakon.
+# While the site runs at hansgit1.github.io/shabakon, baseurl must be /shabakon.
 # Once shabakon.com is connected (CNAME file added), change this to: baseurl: ""
-baseurl: /Shabakon
+baseurl: /shabakon
 exclude:
   - README.md
