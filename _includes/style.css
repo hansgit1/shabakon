@@ -77,7 +77,11 @@ section { padding: 80px 0; }
 
 .contact { background: var(--card); border-top: 1px solid var(--line); text-align: center; }
 .contact .lead { margin-left: auto; margin-right: auto; }
-.links { margin-top: 28px; color: var(--muted); font-size: 15px; }
+.contact h2 { margin-bottom: 24px; }
+.icons { display: flex; justify-content: center; gap: 14px; margin-top: 28px; }
+.icon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); color: var(--deep); transition: background 0.15s, color 0.15s; }
+.icon svg { width: 22px; height: 22px; }
+.icon:hover { background: var(--deep); color: #fff; border-color: var(--deep); }
 
 .foot { padding: 28px 0; font-size: 14px; color: var(--muted); }
 

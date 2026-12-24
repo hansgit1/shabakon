@@ -55,7 +55,6 @@ nl:
 
   contact:
     title: Zin in een kennismaking?
-    text: Plan een gratis gesprek van 30 minuten.
     button: Plan een gesprek
     email_label: E-mail
     linkedin_label: LinkedIn
@@ -110,7 +109,6 @@ en:
 
   contact:
     title: Want to talk?
-    text: Book a free 30-minute call.
     button: Book a call
     email_label: Email
     linkedin_label: LinkedIn
