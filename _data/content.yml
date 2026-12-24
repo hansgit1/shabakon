@@ -7,8 +7,6 @@ linkedin: https://www.linkedin.com/in/hkatib
 
 nl:
   meta_description: Shabakon brengt je Salesforce op orde, met één vast aanspreekpunt in Nederland.
-  switch_label: English
-  switch_url: /en/
   nav:
     how: Hoe we werken
     about: Over
@@ -64,8 +62,6 @@ nl:
 
 en:
   meta_description: Shabakon gets your Salesforce back on track, with one point of contact in the Netherlands.
-  switch_label: Nederlands
-  switch_url: /
   nav:
     how: How we work
     about: About
